@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Banco 100% Real</title>
+</head>
+<body>
+
+<h1 id="titleOfWebPage">Página del banco más fiable del mundo</h1>
+
+<label>Identifíquese: 
+	<input type="text" id="usersName">
+</label>
+<button id="sendUsersName" onclick="showingUsersName()">Confirmar</button>
+
+<h3 id="bankPurse">Saldo: 0€</h3>
+
+<form id="moneyCoin" onsubmit="return false">
+	<select id="selectMoneyCoin">
+		<option id="euroMoney" value=1>Euros
+		<option id="dollarMoney" value=2>Dólares
+	</select>
+	
+	<button onclick="changingCoins()">Cambiar</button>
+	
+</form>
+
+<br>
+
+<form onsubmit="return false" id="pageForm">
+	
+	<label> Ingrese dinero: 
+		<input type="number" id="numbersInput" name="numbersInput" min="1" step="0.01">
+	</label>
+	<button onclick="introducingMoneyToBank()">Ingresar</button>
+	
+	<br>
+	<br>
+	
+	<label> Retirar dinero: 
+		<input type="number" id="numbersRemoval" min="1" step="0.01">
+	</label>
+	<button onclick="removingMoneyFrombank()">Retirar</button>
+	
+	<br>
+	<br>
+	
+	<label> Inversión: 
+		<input type="number" id="investing" min="1" step="0.01">
+	</label>
+	<button onclick="investingMoney()">Calcular</button>
+	
+</form>
+
+<br>
+<input type="checkbox" id="acceptTerms">Aceptar Términos Legales
+
+<br>
+<br>
+<button onclick="resetWebPage()">Reiniciar</button>
+
+<ol id="investmentProgressPrediction">
+	
+</ol>
+
+<h3>--------------------------------------</h3>
+
+<ul id="historyOfMovements">
+
+</ul>
+
+<script src="codigo.js"></script>
+</body>
+</html>
